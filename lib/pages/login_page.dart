@@ -16,9 +16,7 @@ class _LoginPageState extends State<LoginPage> {
           // Background image
           Positioned.fill(
             child: Image.asset(
-              "Images/image.png",
-              fit: BoxFit.fill,
-            ),
+              "Image/image.png",fit: BoxFit.fill),
           ),
 
           // Back button
@@ -35,8 +33,8 @@ class _LoginPageState extends State<LoginPage> {
           Column(
             children: [
               Expanded(
-                flex: 2,
-                child: SizedBox(height: 20), // Space at top
+                flex: 1,
+                child: SizedBox(height: 10), 
               ),
               Expanded(
                 flex: 5,

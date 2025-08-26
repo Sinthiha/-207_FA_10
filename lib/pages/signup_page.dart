@@ -13,10 +13,10 @@ class _SignupPageState extends State<SignupPage> {
     return Scaffold(
       body: Stack(
         children: [
-         
+          // Background image
           Positioned.fill(
             child: Image.asset(
-              "Images/image.png",
+              "Image/image.png",
               fit: BoxFit.fill,
             ),
           ),
@@ -31,11 +31,11 @@ class _SignupPageState extends State<SignupPage> {
             ),
           ),
 
-         
+          // Signup form
           Column(
             children: [
               Expanded(
-                flex: 2,
+                flex: 1,
                 child: SizedBox(height: 10), 
               ),
               Expanded(
@@ -49,6 +49,7 @@ class _SignupPageState extends State<SignupPage> {
                       topRight: Radius.circular(30),
                     ),
                   ),
+                  
                   padding: const EdgeInsets.all(20),
                   child: SingleChildScrollView(
                     child: Column(
@@ -62,52 +63,45 @@ class _SignupPageState extends State<SignupPage> {
                             color: Colors.deepPurple,
                           ),
                         ),
-                        const SizedBox(height: 25),
+                        const SizedBox(height: 20),
 
-                       
-                        Padding(
-                          padding: const EdgeInsets.symmetric(vertical: 8.0),
-                          child: TextField(
-                            decoration: InputDecoration(
-                              labelText: "Email",
-                              border: OutlineInputBorder(
-                                borderRadius: BorderRadius.circular(10),
-                              ),
+                        // Email
+                        TextField(
+                          decoration: InputDecoration(
+                            labelText: "Email",
+                            border: OutlineInputBorder(
+                              borderRadius: BorderRadius.circular(10),
                             ),
                           ),
                         ),
+                        const SizedBox(height: 12),
 
-                      
-                        Padding(
-                          padding: const EdgeInsets.symmetric(vertical: 8.0),
-                          child: TextField(
-                            obscureText: true,
-                            decoration: InputDecoration(
-                              labelText: "Password",
-                              border: OutlineInputBorder(
-                                borderRadius: BorderRadius.circular(10),
-                              ),
+                        // Password
+                        TextField(
+                        
+                          decoration: InputDecoration(
+                            labelText: "Password",
+                            border: OutlineInputBorder(
+                              borderRadius: BorderRadius.circular(10),
                             ),
                           ),
                         ),
+                        const SizedBox(height: 12),
 
-                       
-                        Padding(
-                          padding: const EdgeInsets.symmetric(vertical: 8.0),
-                          child: TextField(
-                            obscureText: true,
-                            decoration: InputDecoration(
-                              labelText: "Confirm Password",
-                              border: OutlineInputBorder(
-                                borderRadius: BorderRadius.circular(10),
-                              ),
+                        // Confirm Password
+                        TextField(
+        
+                          decoration: InputDecoration(
+                            labelText: "Confirm Password",
+                            border: OutlineInputBorder(
+                              borderRadius: BorderRadius.circular(10),
                             ),
                           ),
                         ),
 
                         const SizedBox(height: 25),
 
-                        // Sign Up button
+                       
                         SizedBox(
                           width: double.infinity,
                           height: 50,
@@ -124,14 +118,16 @@ class _SignupPageState extends State<SignupPage> {
                             child: const Text(
                               "Sign Up",
                               style: TextStyle(
-                                  color: Colors.white, fontSize: 18),
+                                color: Colors.white,
+                                fontSize: 18,
+                              ),
                             ),
                           ),
                         ),
 
                         const SizedBox(height: 15),
 
-                        
+                      
                         Row(
                           mainAxisAlignment: MainAxisAlignment.center,
                           children: [
